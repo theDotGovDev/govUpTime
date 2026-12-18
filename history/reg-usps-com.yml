@@ -1,7 +1,7 @@
 url: https://reg.usps.com
-status: down
-code: 400
-responseTime: 244
-lastUpdated: 2026-12-18T13:46:15.308Z
+status: up
+code: 200
+responseTime: 228
+lastUpdated: 2026-12-18T18:24:54.473Z
 startTime: 2024-06-14T03:17:01.959Z
 generator: Upptime <https://github.com/upptime/upptime>
